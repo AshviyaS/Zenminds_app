@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+#ignore system files
+.DS_Store
+
+#ignore macOS folder
+macos
+
+#igoner logs and temp files
+*.log
+*.tmp
